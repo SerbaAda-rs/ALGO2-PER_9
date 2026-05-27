@@ -1,0 +1,9 @@
+A_Latihan_1
+-Program menjadi lebih robust karena dapat menangani kesalahan input menggunakan try dan except. Jika pengguna memasukkan data yang salah, program tidak error tetapi meminta input ulang. Perulangan while True memastikan hanya input angka yang diterima. Selain itu, fungsi membuat kode lebih rapi dan mudah digunakan kembali 
+
+B_Latihan_2
+-Program menjadi lebih robust karena menggunakan try dan except untuk menangani kesalahan input dan pembagian dengan nol. Program juga memakai perulangan while True sehingga tidak langsung berhenti saat terjadi error. Pengguna akan diminta menginput ulang sampai data yang dimasukkan benar.
+
+
+C_Latihan_3
+-Program menjadi lebih robust karena dapat menangani kesalahan input menggunakan try dan except. Program tidak langsung berhenti saat terjadi error dan akan tetap berjalan melalui menu perulangan. Selain itu, program memeriksa data kosong sebelum menghitung rata-rata agar lebih aman digunakan.
